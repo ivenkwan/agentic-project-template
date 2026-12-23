@@ -61,8 +61,8 @@ docker compose -f docker-compose.yml -f docker-compose.dev.yml --profile stack1 
 ### Agent Skills Framework
 Skills live in `.agent/skills/`. Each skill is a directory with a `SKILL.md` file.
 The collection combines the template's project skills with a broader library — core
-document/office skills, data architecture, and financial analysis / equity research —
-all discoverable as flat skill packages under `.agent/skills/`.
+document/office and development skills, data architecture, and financial analysis /
+equity research — all discoverable as flat skill packages under `.agent/skills/`.
 
 **Project skills** (template-specific)
 
@@ -92,6 +92,8 @@ all discoverable as flat skill packages under `.agent/skills/`.
 | `consolidate-memory` | Merge, fix, and prune memory files |
 | `explain-usage` | Explain session token usage |
 | `setup-cowork` | Guided Cowork setup |
+| `context7` | Fetch current, version-aligned library documentation and configure Context7 MCP |
+| `conductor` | Build, run, and operate durable Conductor workflows and AI agents |
 
 **Data architecture** (merged)
 
@@ -160,8 +162,8 @@ agentic-project-template/
 │   └── backend-go/          # Stack 3
 ├── packages/
 │   ├── shared-types/        # Shared TypeScript interfaces
-│   ├── shared-utils/        # Common utilities
-│   └── ui-components/       # Shared component stubs
+│   ├── shared-utils/        # Common utility functions
+│   └── ui-components/       # Shared React/Svelte component stubs
 ├── infra/
 │   ├── nginx/               # Reverse proxy config
 │   ├── postgres/            # DB init scripts
@@ -173,7 +175,7 @@ agentic-project-template/
 │   ├── rules-debug/
 │   └── rules-orchestrator/
 ├── .agent/                  # Agent Skills Framework
-│   ├── skills/              # SKILL.md skill packages (42 merged skills)
+│   ├── skills/              # SKILL.md skill packages (44 merged skills)
 │   └── workflows/           # Slash command workflows
 ├── templates/
 │   └── project-template/    # New-skill starter template (exemplar: enterprise-data-architect)
