@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "mimosa-finding-ledger-batch/v1",
+  "batchId": "stop-20260921T152136009Z-16916-ac56c0a36efa",
+  "runId": "20260921T152136009Z-16916-ac56c0a36efa",
+  "runStatus": "inconclusive",
+  "coverage": {
+    "status": "partial",
+    "reasons": [
+      {
+        "code": "changed_file_unreadable",
+        "stage": "candidate-select",
+        "target": ".dd-build/build_dd.py",
+        "detail": "observed changed file no longer exists or cannot be read",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "candidate-select",
+        "target": ".dd-build/build_dd.py",
+        "detail": "changed_file_unreadable: observed changed file no longer exists or cannot be read",
+        "affectsCompletion": true
+      }
+    ]
+  },
+  "source": {
+    "component": "zcode-hook",
+    "operationId": "Stop"
+  },
+  "revision": "feb8a82873758a257fdabff71251c00564135e89",
+  "diffHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "rulesVersion": "unavailable",
+  "sessionHash": "b4245f86e919833eade9f5e2e8cfbfef81355e07d6c58065fb3341ae98c61393",
+  "reportRef": ".mimosa/reports/task-review-sess_101ab6c9-27d1-47e2-9370-16795f4385a7-20260921T152136009Z-16916-ac56c0a36efa.json",
+  "events": [],
+  "observedFindingIds": [],
+  "verifiedFiles": [],
+  "recordedAt": "2026-09-21T15:21:36.506Z"
+}

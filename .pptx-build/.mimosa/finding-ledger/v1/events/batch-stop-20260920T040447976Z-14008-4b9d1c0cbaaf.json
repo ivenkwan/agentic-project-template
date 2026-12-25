@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "mimosa-finding-ledger-batch/v1",
+  "batchId": "stop-20260920T040447976Z-14008-4b9d1c0cbaaf",
+  "runId": "20260920T040447976Z-14008-4b9d1c0cbaaf",
+  "runStatus": "inconclusive",
+  "coverage": {
+    "status": "partial",
+    "reasons": [
+      {
+        "code": "baseline_partial",
+        "stage": "baseline",
+        "target": ".",
+        "detail": "baseline capture had enumeration or snapshot errors",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "baseline",
+        "target": ".",
+        "detail": "baseline_partial: baseline capture had enumeration or snapshot errors",
+        "affectsCompletion": true
+      }
+    ]
+  },
+  "source": {
+    "component": "zcode-hook",
+    "operationId": "Stop"
+  },
+  "revision": "feb8a82873758a257fdabff71251c00564135e89",
+  "diffHash": "60587732f810d7f1278229491c3102c6d873687b157226abaea3b6f970a68357",
+  "rulesVersion": "unavailable",
+  "sessionHash": "5d6474a8e0c470699880f62c638f4f5f67fd73c653945e446772723787d82657",
+  "reportRef": ".mimosa/reports/task-review-sess_3812f884-90f4-433b-9056-f499ee333639-20260920T040447976Z-14008-4b9d1c0cbaaf.json",
+  "events": [],
+  "observedFindingIds": [],
+  "verifiedFiles": [
+    {
+      "file": "build.js",
+      "direct": "complete",
+      "projectContext": "partial"
+    }
+  ],
+  "recordedAt": "2026-09-20T04:04:48.462Z"
+}

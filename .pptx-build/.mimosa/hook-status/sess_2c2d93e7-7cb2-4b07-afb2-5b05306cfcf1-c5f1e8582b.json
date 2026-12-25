@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "mimosa-hook-status/v1",
+  "recordedAt": "2026-09-20T04:21:02.537Z",
+  "sessionId": "sess_2c2d93e7-7cb2-4b07-afb2-5b05306cfcf1",
+  "event": "PostToolUse",
+  "toolName": "Edit",
+  "file": "C:/Users/ivenk/.zcode/cli/memories/projects/agentic-project-template-ea0a8e95e444f0f6/memory/MEMORY.md",
+  "outcome": "clear",
+  "coverage": "complete",
+  "findingCount": 0,
+  "durationMs": 7,
+  "hostState": "hook_complete",
+  "reportHint": ".mimosa/reports/"
+}

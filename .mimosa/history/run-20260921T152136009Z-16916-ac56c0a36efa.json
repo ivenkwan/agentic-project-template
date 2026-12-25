@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "mimosa-finding-history/v1",
+  "runId": "20260921T152136009Z-16916-ac56c0a36efa",
+  "runStatus": "inconclusive",
+  "errors": [
+    "candidate-select:.dd-build/build_dd.py: changed_file_unreadable: observed changed file no longer exists or cannot be read"
+  ],
+  "target": ".",
+  "revision": "feb8a82873758a257fdabff71251c00564135e89",
+  "diffHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "rulesVersion": "unavailable",
+  "recordedAt": "2026-09-21T15:21:36.009Z",
+  "timing": {
+    "startedAt": "2026-09-21T15:21:35.413Z",
+    "completedAt": "2026-09-21T15:21:36.009Z",
+    "durationMs": 596
+  },
+  "tokens": {
+    "input": 0,
+    "output": 0,
+    "total": 0,
+    "modelCalls": 0,
+    "measurement": "known-zero"
+  },
+  "findings": {
+    "total": 0,
+    "bySeverity": {},
+    "byStatus": {}
+  },
+  "coverage": {
+    "status": "partial",
+    "reasonCounts": {
+      "changed_file_unreadable": 1,
+      "project_check_failed": 1
+    }
+  },
+  "evidenceBoundary": "static_only",
+  "immutableReport": ".mimosa/reports/task-review-sess_101ab6c9-27d1-47e2-9370-16795f4385a7-20260921T152136009Z-16916-ac56c0a36efa.json"
+}

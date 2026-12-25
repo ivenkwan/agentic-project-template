@@ -304,14 +304,14 @@ async function build() {
       s.addText(t, {
         shape: P.shapes.ROUNDED_RECTANGLE, rectRadius: 0.06,
         fill: { color: TINT.s2 }, line: { color: DIML.s2, width: 0.75 },
-        x: 5.15, y, w: 1.5, h: 0.52, align: "center", valign: "middle",
+        x: 5.15, y, w: 1.35, h: 0.52, align: "center", valign: "middle",
         fontFace: SANS, fontSize: 9.5, color: TXT, margin: 0,
       });
     });
-    arrow(s, 6.68, 2.11, 0.4, 0.91, DIML.s2);
-    arrow(s, 6.68, 2.73, 0.4, 0.29, DIML.s2);
-    arrow(s, 6.68, 3.02, 0.4, 0.33, DIML.s2, true);
-    arrow(s, 6.68, 3.02, 0.4, 0.95, DIML.s2, true);
+    arrow(s, 6.54, 2.11, 0.35, 0.91, DIML.s2);
+    arrow(s, 6.54, 2.73, 0.35, 0.29, DIML.s2);
+    arrow(s, 6.54, 3.02, 0.35, 0.33, DIML.s2, true);
+    arrow(s, 6.54, 3.02, 0.35, 0.95, DIML.s2, true);
     s.addText([
       { text: "CONTEXT", options: { fontSize: 11, bold: true, color: C.s2, breakLine: true } },
       { text: "WINDOW", options: { fontSize: 11, bold: true, color: C.s2, breakLine: true } },
@@ -319,20 +319,20 @@ async function build() {
     ], {
       shape: P.shapes.ROUNDED_RECTANGLE, rectRadius: 0.07,
       fill: { color: BG }, line: { color: C.s2, width: 1.5 },
-      x: 7.1, y: 2.52, w: 1.42, h: 1.0, align: "center", valign: "middle", fontFace: SANS, margin: 0,
+      x: 6.89, y: 2.52, w: 1.35, h: 1.0, align: "center", valign: "middle", fontFace: SANS, margin: 0,
     });
-    arrow(s, 8.56, 3.02, 0.3, 0, C.s2);
+    arrow(s, 8.28, 3.02, 0.29, 0, C.s2);
     s.addText("LLM", {
       shape: P.shapes.ROUNDED_RECTANGLE, rectRadius: 0.06,
       fill: { color: TINT.s2 }, line: { color: DIML.s2, width: 0.75 },
-      x: 8.88, y: 2.4, w: 0.62, h: 0.5, align: "center", valign: "middle",
+      x: 8.61, y: 2.77, w: 0.62, h: 0.5, align: "center", valign: "middle",
       fontFace: SANS, fontSize: 11, bold: true, color: TXT, margin: 0,
     });
-    arrow(s, 9.19, 2.92, 0, 0.38, C.s2);
+    arrow(s, 8.92, 3.29, 0, 0.31, C.s2);
     s.addText("Grounded action", {
       shape: P.shapes.ROUNDED_RECTANGLE, rectRadius: 0.06,
       fill: { color: TINT.s2 }, line: { color: DIML.s2, width: 0.75 },
-      x: 8.42, y: 3.32, w: 1.55, h: 0.55, align: "center", valign: "middle",
+      x: 8.34, y: 3.62, w: 1.16, h: 0.55, align: "center", valign: "middle",
       fontFace: SANS, fontSize: 9.5, color: TXT, margin: 0,
     });
     s.addText("// every input on the left is now an engineering decision", {
@@ -406,7 +406,7 @@ async function build() {
       ["2023–24", "LangChain, LlamaIndex", "composable agent toolkits"],
       ["2024", "MCP", "tools get a standard port"],
       ["2025", "Agentic CLIs", "coding agents ship as products"],
-      ["2026 →", "Harness era", "gateways, sub-agents, runtimes"],
+      ["2025–26", "Harness era", "gateways & self-improving runtimes"],
     ];
     steps.forEach(([yr, name, desc], i) => {
       const x = 0.5 + i * 1.81;
@@ -428,11 +428,11 @@ async function build() {
     title(s, "Five Agents That Define the Era");
 
     const agents = [
-      ["rocket", "AutoGPT", "2023", "THE PIONEER", "First viral open-source autonomous agent: a goal-driven think–act loop. Harnesses proved buildable — and hard."],
-      ["search", "DeepAgent", "2025", "DEEP RESEARCH", "Planning tool + sub-agents + a virtual file system, tuned for long-horizon, multi-step research tasks."],
-      ["exch", "ACPAgent", "2025", "PROTOCOL-NATIVE", "Speaks open agent–client protocols, so one agent plugs into many IDEs, editors, and frontends."],
-      ["server", "OpenClaw", "2026", "SELF-HOSTED", "Open-source personal-assistant gateway — connects to your chat channels and runs on your own hardware."],
-      ["feather", "HermesAgent", "2026", "OPEN-WEIGHT", "The Hermes model family paired with a task-harness runtime for tool use and long-running jobs."],
+      ["rocket", "AutoGPT", "2023", "THE PIONEER", "First viral open-source autonomous agent (Mar 2023): chained GPT-4 sub-tasks toward a plain-language goal."],
+      ["search", "DeepAgent", "2025", "LANGGRAPH HARNESS", "LangChain's batteries-included harness: planning, sub-agents, filesystem, and persistent memory."],
+      ["exch", "ACPAgent", "2025", "PROTOCOL-NATIVE", "Agents speaking Zed's Agent Client Protocol: one agent plugs into Zed, JetBrains, and any ACP editor."],
+      ["server", "OpenClaw", "2025", "SELF-HOSTED", "Steinberger's assistant gateway: 20+ chat channels to swappable LLM backends, all on your hardware."],
+      ["feather", "HermesAgent", "2025", "SELF-IMPROVING", "Nous Research's agent that grows with you: builds reusable skills from experience across sessions."],
     ];
     const draw = ([ic, name, yr, tag, desc], i, special) => {
       const x = 0.5 + (i % 3) * 3.17, y = 1.32 + Math.floor(i / 3) * 2.02;
@@ -453,7 +453,7 @@ async function build() {
       x: 7.04, y: 4.2, w: 2.56, h: 0.9, valign: "top", fontFace: SANS, fontSize: 9.5, color: TXT, margin: 0,
     });
     rail(s, 2, "08 / 10");
-    s.addNotes("Five products, five postures: pioneer, deep-research harness, protocol-native, self-hosted gateway, open-weight stack. The pattern card is the synthesis.");
+    s.addNotes("Five products, five postures: pioneer, LangGraph harness, protocol-native, self-hosted gateway, self-improving. Note: 'ACPAgent' is a class, not one product — any agent implementing Zed's Agent Client Protocol (Jun 2025) qualifies. OpenClaw launched Nov 2025 as Warelay, renamed OpenClaw Jan 2026. hermes-agent is Nous Research (Jul 2025). The pattern card is the synthesis.");
   }
 
   // ============ S9 · COMPARISON TABLE ============
